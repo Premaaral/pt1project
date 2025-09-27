@@ -1,0 +1,106 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: white;
+  color: black;
+  line-height: 1.6;
+  padding: 20px;
+}
+
+header {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+header h1 {
+  color: purple;
+  margin-bottom: 10px;
+}
+
+header p {
+  color: purple;
+}
+
+.back-btn {
+  text-align: right;
+  margin-bottom: 20px;
+}
+
+.back-btn a {
+  display: inline-block;
+  background:purple;
+  color: white;
+  padding: 8px 16px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.back-btn a:hover {
+  background: white;
+  color: purple;
+}
+
+.path {
+  margin-bottom: 40px;
+}
+
+.path h2 {
+  margin-bottom: 15px;
+  color: black;
+  text-align: center;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 20px;
+  justify-content: center;  
+  max-width: 1000px;      
+  margin: 0 auto; 
+}
+
+
+.card {
+  border: 2px solid black ;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+  border-radius: 12px;
+  padding: 20px;
+  transition: transform 0.2s ease-in-out;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  opacity: 0.9;
+}
+
+.card h3 {
+  margin-bottom: 10px;
+  color: darkred;
+}
+
+.card p {
+  margin-bottom: 10px;
+  color: black;
+}
+
+footer {
+  text-align: center;
+  margin-top: 40px;
+  padding: 15px;
+  background: navy;
+  color: white;
+  border-radius: 10px;
+}
+
+.skyblue:hover { background: skyblue; }
+.lightgreen:hover { background: lightgreen; }
+.lightpink:hover { background: lightpink; }
+.peachpuff:hover { background: peachpuff; }
+.thistle:hover { background: thistle; }
+.khaki:hover { background: khaki; }

@@ -1,0 +1,101 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  background: white; /* solid white page background */
+  color: rgb(102, 10, 102); /* default text color */
+  line-height: 1.6;
+  padding: 20px;
+}
+
+.courses {
+  max-width: 1200px;
+  margin: auto;
+}
+
+.courses h2 {
+  text-align: center;
+  font-size: 2.2rem;
+  color: rgb(83, 6, 83); 
+  margin-bottom: 30px;
+}
+
+.courses h3 {
+  margin: 40px 0 20px;
+  color: rgb(84, 6, 84);
+  font-size: 1.6rem;
+}
+
+.back-btn {
+  text-align: right;
+  margin-bottom: 20px;
+}
+
+.back-btn a {
+  display: inline-block;
+  background: white; 
+  color: rgb(82, 1, 82);
+  border: 1px solid rgb(77, 2, 77); 
+  padding: 10px 20px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.back-btn a:hover {
+  background: rgb(96, 3, 96); 
+  color: white; 
+  transform: scale(1.05);
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background: white;
+  color: rgb(99, 8, 99); 
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.1);
+  transition: transform 0.3s, box-shadow 0.3s;
+  border-left: 6px solid rgb(93, 5, 93); 
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 25px rgba(138,43,226,0.3); 
+}
+
+.card h4 {
+  font-size: 1.1rem;
+  color: rgb(79, 4, 79);
+}
+
+.card a {
+  text-decoration: none;
+  color: rgb(103, 6, 103);
+  font-weight: bold;
+  transition: color 0.3s;
+}
+
+.card a:hover {
+  color: rgb(63, 4, 88);
+}
+
+@media (max-width: 768px) {
+  .courses h2 {
+    font-size: 1.8rem;
+  }
+  .courses h3 {
+    font-size: 1.3rem;
+  }
+}
